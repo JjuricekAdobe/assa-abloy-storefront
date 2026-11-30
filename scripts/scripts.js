@@ -207,8 +207,12 @@ export function decorateMain(main) {
 async function loadEager(doc) {
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
-  // Brand theme for the Yale Home storefront (/yale-home/, metadata theme: yale-home). Other pages are unaffected.
-  if (document.body.classList.contains('yale-home')) await loadCSS(`${window.hlx.codeBasePath}/styles/yale-home.css`);
+  // Brand themes: page metadata "theme: <name>" loads /styles/themes/<name>.css (e.g. yale-home, mercor).
+  // Pages without a theme (the ASSA ABLOY group store) load nothing extra.
+  const brandTheme = document.querySelector('meta[name="theme"]')?.content?.trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+  if (brandTheme) {
+    try { await loadCSS(`${window.hlx.codeBasePath}/styles/themes/${brandTheme}.css`); } catch (e) { /* no stylesheet for this theme */ }
+  }
 
   const main = doc.querySelector('main');
   if (main) {
