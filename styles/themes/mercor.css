@@ -1,0 +1,104 @@
+/* ------------------------------------------------------------------
+ * Mercor theme (page metadata "theme: mercor"), e.g. /mercor-pl/.
+ * Modern graphite and cool greys with one light-green accent, used for
+ * light, focus and calls to action. Type: Manrope. Not loaded by the
+ * ASSA ABLOY group store.
+ * ------------------------------------------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+body.mercor,
+body.mercor .dropin-design {
+  --mc-graphite: #24282b;
+  --mc-graphite-2: #3a3f43;
+  --mc-slate: #5d656b;
+  --mc-mist: #e9eceb;
+  --mc-paper: #f5f6f4;
+  --mc-line: #dfe3e1;
+  --mc-green: #9ee0ae;
+  --mc-green-2: #7fd394;
+  --mc-green-ink: #1f6b3f;
+  --mc-font: 'Manrope', 'Helvetica Neue', arial, sans-serif;
+
+  /* re-point the shared theme tokens */
+  --aa-navy: var(--mc-graphite);
+  --aa-navy-2: var(--mc-graphite-2);
+  --aa-cyan: var(--mc-green);
+  --aa-mist: #dcf5e2;
+  --aa-stone: var(--mc-paper);
+  --aa-slate: var(--mc-slate);
+  --aa-line: var(--mc-line);
+  --aa-font: var(--mc-font);
+  --color-brand-300: #7b8388;
+  --color-brand-500: var(--mc-graphite);
+  --color-brand-600: var(--mc-graphite-2);
+  --color-brand-700: #16191b;
+  --color-button-active: #16191b;
+  --color-button-hover: var(--mc-graphite-2);
+  --color-button-focus: #dcf5e2;
+  --color-informational-500: var(--mc-green);
+  --color-informational-800: var(--mc-green-ink);
+  --color-neutral-800: var(--mc-slate);
+  --color-neutral-900: var(--mc-graphite);
+  --shape-border-radius-1: 10px;
+  --shape-border-radius-2: 10px;
+  --shape-border-radius-3: 14px;
+  --type-base-font-family: var(--mc-font);
+}
+
+body.mercor { color: var(--mc-graphite); font-family: var(--mc-font); background: #fff; }
+body.mercor h1, body.mercor h2, body.mercor h3,
+body.mercor h4, body.mercor h5, body.mercor h6 {
+  font-family: var(--mc-font);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--mc-graphite);
+}
+
+/* Buttons: light green with graphite text, soft corners */
+body.mercor a.button:any-link,
+body.mercor button.button,
+body.mercor .dropin-button--primary {
+  border-radius: 10px;
+  background: var(--mc-green);
+  color: var(--mc-graphite);
+  font-weight: 700;
+}
+body.mercor a.button:hover,
+body.mercor button.button:hover,
+body.mercor .dropin-button--primary:hover { background: var(--mc-green-2); color: var(--mc-graphite); }
+
+/* Header: white with a green hairline, graphite links */
+body.mercor header .nav-wrapper { background: #fff; border-bottom: 3px solid var(--mc-green); }
+body.mercor header nav .nav-sections a:any-link,
+body.mercor header nav .nav-sections p { color: var(--mc-graphite); font-weight: 600; }
+body.mercor header nav .nav-sections a:hover { color: var(--mc-green-ink); }
+body.mercor header nav .nav-brand img { width: auto; height: 34px; display: block; }
+
+/* Hero: graphite with a soft green light instead of the ASSA ABLOY navy and cyan */
+body.mercor .opening {
+  background:
+    radial-gradient(1200px 600px at 85% 20%, rgb(158 224 174 / 22%), transparent 60%),
+    linear-gradient(135deg, #2b3034 0%, #1d2124 100%);
+}
+body.mercor .opening-gap { background: #1f2326; border-left-color: rgb(255 255 255 / 6%); }
+body.mercor .opening-gap::before { background: var(--mc-green); box-shadow: 0 0 24px 6px rgb(158 224 174 / 35%), 0 0 120px 30px rgb(158 224 174 / 14%); }
+body.mercor .opening h1 { font-weight: 700; letter-spacing: -0.035em; }
+body.mercor .opening p { color: rgb(241 243 242 / 78%); }
+body.mercor .opening a.opening-link { border-radius: 10px; border-color: rgb(255 255 255 / 30%); }
+body.mercor .opening a.opening-link-primary { background: var(--mc-green); border-color: var(--mc-green); color: var(--mc-graphite); font-weight: 700; }
+body.mercor .opening a.opening-link-primary:hover { background: var(--mc-green-2); border-color: var(--mc-green-2); }
+body.mercor .opening a.opening-link:hover { border-color: var(--mc-green); }
+body.mercor .opening-backdrop::after { background: linear-gradient(90deg, rgb(29 33 36 / 92%) 0%, rgb(29 33 36 / 80%) 40%, rgb(29 33 36 / 55%) 100%); }
+
+/* Category cards: light grey tiles with rounded corners */
+body.mercor .doors-list { gap: 16px; background: transparent; border: 0; }
+body.mercor .door { background: var(--mc-paper); border-radius: 14px; overflow: hidden; }
+body.mercor .door-panel:hover,
+body.mercor .door-panel:focus-visible { background: var(--mc-mist); }
+body.mercor .door-name { font-weight: 700; }
+body.mercor .door-cta { color: var(--mc-green-ink); font-weight: 600; text-decoration-color: var(--mc-green); text-decoration-thickness: 2px; }
+
+/* Footer: graphite */
+body.mercor footer .footer { background: var(--mc-graphite); color: #d9dddb; }
+body.mercor footer .footer a:any-link { color: #fff; }
+body.mercor footer .footer a:hover { color: var(--mc-green); }
