@@ -102,3 +102,12 @@ body.mercor .door-cta { color: var(--mc-green-ink); font-weight: 600; text-decor
 body.mercor footer .footer { background: var(--mc-graphite); color: #d9dddb; }
 body.mercor footer .footer a:any-link { color: #fff; }
 body.mercor footer .footer a:hover { color: var(--mc-green); }
+
+/* Readability fixes: headings on dark surfaces stay light; the nav fits on one line */
+body.mercor .opening h1, body.mercor .opening h2 { color: #fff; }
+body.mercor footer h1, body.mercor footer h2, body.mercor footer h3,
+body.mercor footer h4, body.mercor footer h5, body.mercor footer h6 { color: #fff; }
+@media (width >= 900px) {
+  body.mercor header nav .nav-sections a:any-link,
+  body.mercor header nav .nav-sections p { font-size: 1.45rem; letter-spacing: -0.005em; white-space: nowrap; }
+}
