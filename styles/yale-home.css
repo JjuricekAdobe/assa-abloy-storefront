@@ -82,8 +82,9 @@ body.yale-home .opening-gap { display: none; }
 body.yale-home .opening-backdrop { width: 100%; }
 body.yale-home .opening-backdrop img { object-position: 85% 50%; }
 body.yale-home .opening-backdrop::after { background: linear-gradient(90deg, rgb(255 216 0 / 96%) 0%, rgb(255 216 0 / 82%) 36%, rgb(255 216 0 / 0%) 52%); }
-body.yale-home .opening-content { align-self: center; padding-block: 72px; max-width: calc(640px + max(32px, calc((100vw - 1200px) / 2))); }
-body.yale-home .opening h1 { color: var(--yh-ink); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(3.6rem, 5.4vw, 6.4rem); }
+body.yale-home .opening-content { align-self: center; padding-block: 72px; max-width: calc(500px + max(32px, calc((100vw - 1200px) / 2))); }
+body.yale-home .opening h1 { color: var(--yh-ink); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(3.4rem, 4.2vw, 5.4rem); }
+body.yale-home .opening p { max-width: 36ch; }
 body.yale-home .opening p { color: var(--yh-ink); }
 body.yale-home .opening a.opening-link { border-color: var(--yh-ink); color: var(--yh-ink); border-radius: 4px; font-weight: 700; }
 body.yale-home .opening a.opening-link-primary { background: var(--yh-ink); border-color: var(--yh-ink); color: #fff; }
