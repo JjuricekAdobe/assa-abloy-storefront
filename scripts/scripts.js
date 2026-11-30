@@ -207,6 +207,8 @@ export function decorateMain(main) {
 async function loadEager(doc) {
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
+  // Brand theme for the Yale Home storefront (/yale-home/, metadata theme: yale-home). Other pages are unaffected.
+  if (document.body.classList.contains('yale-home')) await loadCSS(`${window.hlx.codeBasePath}/styles/yale-home.css`);
 
   const main = doc.querySelector('main');
   if (main) {
