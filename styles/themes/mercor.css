@@ -111,3 +111,9 @@ body.mercor footer h4, body.mercor footer h5, body.mercor footer h6 { color: #ff
   body.mercor header nav .nav-sections a:any-link,
   body.mercor header nav .nav-sections p { font-size: 1.45rem; letter-spacing: -0.005em; white-space: nowrap; }
 }
+
+/* Store switcher in the dark footer */
+body.mercor footer .storeview-switcher-button,
+body.mercor footer .storeview-switcher-button button,
+body.mercor footer .storeview-switcher-button span { color: #fff; }
+body.mercor footer .storeview-switcher-button svg { color: #fff; stroke: currentColor; }
