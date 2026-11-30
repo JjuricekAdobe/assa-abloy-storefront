@@ -103,3 +103,9 @@ body.yale-home main .section.doors-container { background: var(--yh-grey); }
 body.yale-home footer .footer { background: var(--yh-ink); color: #e9e9e9; }
 body.yale-home footer .footer a:any-link { color: #fff; }
 body.yale-home footer .footer a:hover { color: var(--yh-yellow); }
+
+/* Store switcher in the dark footer */
+body.yale-home footer .storeview-switcher-button,
+body.yale-home footer .storeview-switcher-button button,
+body.yale-home footer .storeview-switcher-button span { color: #fff; }
+body.yale-home footer .storeview-switcher-button svg { color: #fff; stroke: currentColor; }
